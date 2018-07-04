@@ -1,4 +1,4 @@
-## Ocean Worlds Workflow Kanbans
+## Workflow Kanbans
 
 * 01 - Clippings  - [Kanban](https://github.com/crubble/oceanWorlds/projects/1)
 * 02 - Create Type Data - [Kanban](https://github.com/crubble/oceanWorlds/projects/2)
